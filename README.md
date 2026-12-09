@@ -1,5 +1,9 @@
 # 放学后
 
+> **Status: private incubation.** This project is under active internal development. The public repository reflects an early stage and is updated at milestone boundaries.
+>
+> 状态：内部孵化中。本仓为早期阶段存档，里程碑节点时更新。
+
 > 副标题仍在确定中。
 
 一部以高中社团为舞台、把工程、计算机科学、算法、数学、物理等知识自然写进剧情的长篇视觉小说。作品本体是完全预写、确定性的传统 VN；制作阶段可以使用辅助工具，但 APK 运行时不依赖 AI 或在线模型。
